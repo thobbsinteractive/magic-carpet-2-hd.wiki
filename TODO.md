@@ -4,5 +4,5 @@
 -write OpenGL renderer
 # Turican
 -split and clean sound procedures to separate files<br>
--update HR textures
+-update HR textures<br>
 -clean sub_75650
