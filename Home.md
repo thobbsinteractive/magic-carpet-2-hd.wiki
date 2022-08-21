@@ -1,1 +1,2 @@
-[Interesting sources](https://github.com/thobbsinteractive/magic-carpet-2-hd/wiki/Sources)
+[Interesting sources](https://github.com/thobbsinteractive/magic-carpet-2-hd/wiki/Sources)<br>
+[Renames in future](https://github.com/thobbsinteractive/magic-carpet-2-hd/wiki/Rename-in-future)
