@@ -1,1 +1,1 @@
-Main wiki
+[Interesting sources](https://github.com/thobbsinteractive/magic-carpet-2-hd/wiki/Sources)
