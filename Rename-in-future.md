@@ -1,3 +1,4 @@
+# Variables:
 dwordindex_38396->type_0x3F_63 -> dwordindex_38396->class_0x3F_63<br>
 dwordindex_38396->subtype_0x40_64 -> dwordindex_38396->model_0x40_64 <br>
 dwordindex_38396->byte_0x45_69 -> dwordindex_38396->state_0x45_69<br>
@@ -10,3 +11,5 @@ dwordindex_38396->word_0x1A_26 -> dwordindex_38396->id_0x1A_26<br>
 dwordindex_38396->word_0x28_40 -> dwordindex_38396->parentId_0x28_40<br>
 dwordindex_38396->dword_0x90_144 -> dwordindex_38396->mana_0x90_144<br>
 dwordindex_38396->dword_0x8C_140 -> dwordindex_38396->maxMana_0x8C_140<br>
+# Procedures:
+SetMousePositionByRes_6EDB0 -> SetCenterScreenForFlyAssistant_6EDB0 
