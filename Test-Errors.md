@@ -1,0 +1,4 @@
+`			x_D41A0_BYTEARRAY_4_struct.byte_brightness_13 = *(uint8_t*)&v10[13];`
+			`x_D41A0_BYTEARRAY_4_struct.wordindex_14 = *(uint16_t*)&v10[14];`
+			`x_D41A0_BYTEARRAY_4_struct.dwordindex_16 = *(uint32_t*)&v10[16];`
+			`*x_D41A0_BYTEARRAY_4_struct.stubb = *(uint16_t*)&v10[20];`
