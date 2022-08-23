@@ -2,3 +2,7 @@
 ## Magic Carpet 2:
 [Magic Carpet 2/Game Mechanics and Glitches](https://kb.speeddemosarchive.com/Magic_Carpet_2/Game_Mechanics_and_Glitches)<br>
 [Manual](http://www.thealmightyguru.com/Wiki/images/c/c9/Magic_Carpet_2_-_DOS_-_Manual_%28UK%29.pdf)
+
+## AIL(Audio Interface Library):
+[AIL](http://www.vgmpf.com/Wiki/index.php/Audio_Interface_Library)
+[source code of AIL2](https://github.com/Tronix286/AIL2)
