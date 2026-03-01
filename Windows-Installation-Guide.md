@@ -20,7 +20,7 @@ Or mount an ISO of the Magic Carpet 2 CD.
 
 **Click [Next]**
 
-- 8: Click if you want to install "Enhanced Textures". These are scaled up textures and make the game look better:
+- 8: Uncheck if you do NOT want to install "Enhanced Textures". These are scaled up textures and make the game look better:
 <img width="496" height="390" alt="image" src="https://github.com/user-attachments/assets/cb08c97f-b8a8-48bf-8f1e-ee97a7c6be41" />
 
 - 9: Magic Carpet 2 HD will now install.
