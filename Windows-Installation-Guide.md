@@ -4,7 +4,7 @@
 Or mount an ISO of the Magic Carpet 2 CD.
 - 2: Download the x86 or x64 MSI file. (x64 is faster but also a little more buggy) https://github.com/thobbsinteractive/magic-carpet-2-hd/releases/latest
 - 3: Run the MSI file. 
-- 4: First you will be prompted that the file is not Safe (this is because it is not signed as these keys cost). Click [Advanced] and then [Run anyway]
+- 4: First you will be prompted that the file is not Safe (this is because it is not signed as these keys cost). Click **[Advanced]** and then **[Run anyway]**
 <img width="532" height="501" alt="image" src="https://github.com/user-attachments/assets/af265b5b-61b4-4dac-9d6e-726331bc3d94" />
 
 - 5: The Intro screen will show:
