@@ -49,7 +49,7 @@ There are two options. One copies from the GOG version. This version also rips t
 - 18: Any errors will be output to "log.txt"
 
 ## What if extraction does not work!!
-To run, the Game needs the contents of the CD in "CD_Data" (1). Where Magic Carpet is first run it create also creates a "NETHERW" (2) folder. This also needs to be in the "Magic Carpet 2 HD" folder.
+To run, the Game needs the contents of the CD in "CD_Data" (1). When Magic Carpet 2 (DOS) is first run it create also creates a "NETHERW" (2) folder. This also needs to be copied in the "Magic Carpet 2 HD" folder.
 
 <img width="778" height="582" alt="image" src="https://github.com/user-attachments/assets/dfe223ef-e6d7-4296-a421-c422f26e6b37" />
 
