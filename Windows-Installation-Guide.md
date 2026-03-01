@@ -36,7 +36,7 @@ There are two options. One copies from the GOG version. This version also rips t
 
 - 13: Once you get the "Extraction Successful" message, you can click **[Next]**
 
-- 14: The next steps install C++ Re-distributable. This is need for the logging and very much need to run the game.
+- 14: The next steps install C++ Re-distributable. This is needed for the logging and very much needed to run the game.
 <img width="496" height="393" alt="image" src="https://github.com/user-attachments/assets/6eeac4e9-6017-4f8d-923c-eb13fa024fe2" />
 
 - 15: If all has gone well, you have successfully installed Magic Carpet HD 2:
