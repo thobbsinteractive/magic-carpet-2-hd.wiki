@@ -45,7 +45,7 @@ There are two options. One copies from the GOG version. This version also rips t
 - 16: Click the Start menu shortcut "Magic Carpet 2 HD" to run the game.
 <img width="778" height="730" alt="image" src="https://github.com/user-attachments/assets/a3a5481c-2673-430d-8425-45d2a046ced9" />
 
-- 17: Finally, because it is not signed, you Virus checker might stop the game for starting while it does an assessment.
+- 17: Finally, because it is not signed, your Virus checker might stop the game for starting while it does an assessment.
 - 18: Any errors will be output to "log.txt"
 
 ## What if extraction does not work!!
